@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Personal Website</title>
-  <link rel="icon" type="image/png" href="assets/creeper.png.png">
+  <title>Personal Website</title>
+  <link rel="icon" type="image/png" href="assets/creeper.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
@@ -18,7 +18,7 @@
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
   <div class="container">
     <a class="navbar-brand" href="#home" data-i18n="nav_brand">MySite</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" data-testid="menu" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navMenu">
@@ -32,9 +32,9 @@
         <li class="nav-item"><a class="nav-link" href="#contacts" data-i18n="nav_contacts">Contacts</a></li>
         <li class="nav-item ms-lg-3">
           <div class="btn-group btn-group-sm" role="group" aria-label="Language switcher">
-            <button class="btn btn-outline-light lang-btn" data-lang="en" aria-label="English">EN</button>
-            <button class="btn btn-outline-light lang-btn" data-lang="ru" aria-label="Русский">RU</button>
-            <button class="btn btn-outline-light lang-btn" data-lang="kz" aria-label="Қазақша">KZ</button>
+            <button class="btn btn-outline-light lang-btn" data-lang="en" data-testid="lang-en" aria-label="English">EN</button>
+            <button class="btn btn-outline-light lang-btn" data-lang="ru" data-testid="lang-ru" aria-label="Русский">RU</button>
+            <button class="btn btn-outline-light lang-btn" data-lang="kz" data-testid="lang-kk" aria-label="Қазақша">KZ</button>
           </div>
         </li>
       </ul>
@@ -43,9 +43,9 @@
 </nav>
 
 <!-- HERO -->
-<section id="home" class="hero d-flex align-items-center">
+<section id="home" class="hero d-flex align-items-center" data-section="intro">
   <div class="container text-center fade-in">
-    <img src="assets/creeper.png.png" alt="Profile photo" class="mb-3" width="150" height="150">
+    <img src="assets/creeper.png" alt="Profile photo" class="mb-3" width="150" height="150">
     <h1 class="display-5 fw-bold" data-i18n="hero_name">Kalysh Gulzhamal</h1>
     <p class="lead" data-i18n="hero_major">Information Systems Student at KBTU</p>
     <p data-i18n="hero_desc">Welcome to my personal website. Here you can learn about my education, achievements and future plans.</p>
@@ -54,7 +54,7 @@
 </section>
 
 <!-- EDUCATION -->
-<section id="education" class="py-5">
+<section id="education" class="py-5" data-section="education">
   <div class="container fade-in">
     <h2 class="text-center mb-4" data-i18n="edu_title">Education</h2>
     <div class="row g-4">
@@ -88,7 +88,7 @@
 </section>
 
 <!-- ACHIEVEMENTS -->
-<section id="achievements" class="py-5 bg-light">
+<section id="achievements" class="py-5 bg-light" data-section="projects">
   <div class="container fade-in">
     <h2 class="text-center mb-4" data-i18n="ach_title">Achievements</h2>
     <div class="row g-4">
@@ -123,7 +123,7 @@
 </section>
 
 <!-- SUBJECTS -->
-<section id="subjects" class="py-5">
+<section id="subjects" class="py-5" data-section="subjects">
   <div class="container fade-in">
     <h2 class="text-center mb-4" data-i18n="sub_title">Completed Subjects</h2>
     <ul class="list-group list-group-flush">
@@ -137,7 +137,7 @@
 </section>
 
 <!-- EXTRACURRICULAR -->
-<section id="extracurricular" class="py-5 bg-light">
+<section id="extracurricular" class="py-5 bg-light" data-section="activities">
   <div class="container fade-in">
     <h2 class="text-center mb-4" data-i18n="extra_title">Extracurricular Activities</h2>
     <div class="row g-4">
@@ -162,7 +162,7 @@
 </section>
 
 <!-- FUTURE -->
-<section id="future" class="py-5">
+<section id="future" class="py-5" data-section="plans">
   <div class="container fade-in">
     <h2 class="text-center mb-4" data-i18n="fut_title">Future Plans</h2>
     <div class="row g-4">
@@ -187,7 +187,7 @@
 </section>
 
 <!-- CONTACTS -->
-<section id="contacts" class="py-5 bg-dark text-white">
+<section id="contacts" class="py-5 bg-dark text-white" data-section="contact">
   <div class="container text-center fade-in">
     <h2 class="mb-4" data-i18n="con_title">Contacts</h2>
     <p data-i18n="con_desc">Feel free to reach out:</p>
