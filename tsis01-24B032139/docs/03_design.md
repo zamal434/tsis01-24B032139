@@ -4,8 +4,8 @@
 - **Sitemap:** Single-page layout with sections: Home, Education, Achievements, Subjects, Activities, Future Plans, Contacts.
 - **Wireframes:** Created for desktop (3-column layout) and mobile (1-column layout with hamburger menu). 
 
-![Desktop Wireframe](diagrams/wireframe-desktop.png)
-![Mobile Wireframe](diagrams/wireframe-mobile.png)
+![Desktop Wireframe](diagrams/wireframe_desktop.png)
+![Mobile Wireframe](diagrams/wireframe_mobile.png)
 
 ## UML diagrams
 - **Use Case Diagram:** Visitor views sections, switches language (KZ/RU/EN).
