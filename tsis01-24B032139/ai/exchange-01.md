@@ -2,7 +2,7 @@
 id: 1
 date: 2026-12-01
 tool: DeepSeek
-model: DeepSeek V3/V4
+model: DeepSeek-V3
 stage: planning
 ---
 ## Prompt summary
