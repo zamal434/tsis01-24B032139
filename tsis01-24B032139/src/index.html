@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Website</title>
+  <link rel="icon" type="image/png" href="assets/creeper.png.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home" data-i18n="nav_brand">MySite</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#home" data-i18n="nav_home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education" data-i18n="nav_education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#achievements" data-i18n="nav_achievements">Achievements</a></li>
+        <li class="nav-item"><a class="nav-link" href="#subjects" data-i18n="nav_subjects">Subjects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#extracurricular" data-i18n="nav_extra">Extracurricular</a></li>
+        <li class="nav-item"><a class="nav-link" href="#future" data-i18n="nav_future">Future</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacts" data-i18n="nav_contacts">Contacts</a></li>
+        <li class="nav-item ms-lg-3">
+          <div class="btn-group btn-group-sm" role="group" aria-label="Language switcher">
+            <button class="btn btn-outline-light lang-btn" data-lang="en" aria-label="English">EN</button>
+            <button class="btn btn-outline-light lang-btn" data-lang="ru" aria-label="Русский">RU</button>
+            <button class="btn btn-outline-light lang-btn" data-lang="kz" aria-label="Қазақша">KZ</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero d-flex align-items-center">
+  <div class="container text-center fade-in">
+    <img src="assets/creeper.png.png" alt="Profile photo" class="mb-3" width="150" height="150">
+    <h1 class="display-5 fw-bold" data-i18n="hero_name">Kalysh Gulzhamal</h1>
+    <p class="lead" data-i18n="hero_major">Information Systems Student at KBTU</p>
+    <p data-i18n="hero_desc">Welcome to my personal website. Here you can learn about my education, achievements and future plans.</p>
+    <a href="#contacts" class="btn btn-primary btn-lg mt-3" data-i18n="hero_btn">Contact Me</a>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="py-5">
+  <div class="container fade-in">
+    <h2 class="text-center mb-4" data-i18n="edu_title">Education</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <img src="assets/kbtu-logo.jpg" alt="KBTU Logo" width="80" class="mb-3">
+            <h5 class="card-title" data-i18n="edu_kbtu">KBTU</h5>
+            <p class="card-text" data-i18n="edu_kbtu_desc">Kazakh-British Technical University, Information Systems.</p>
+            </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title" data-i18n="edu_major">Major</h5>
+            <p class="card-text" data-i18n="edu_major_desc">Information Systems, 3rd year.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title" data-i18n="edu_school">Previous School</h5>
+            <p class="card-text" data-i18n="edu_school_desc">Amangeldi Imanov average school.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="py-5 bg-light">
+  <div class="container fade-in">
+    <h2 class="text-center mb-4" data-i18n="ach_title">Achievements</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title" data-i18n="ach_1">Olympiad Winner</h5>
+            <p class="card-text" data-i18n="ach_1_desc">Course Project Participant — Took part in a team course project on web development.
+
+</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title" data-i18n="ach_2">Programming Project</h5>
+            <p class="card-text" data-i18n="ach_2_desc">Personal Website Project — Designed and built this personal website as part of a software engineering course.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title" data-i18n="ach_3">Certificate</h5>
+            <p class="card-text" data-i18n="ach_3_desc">Coursera, nFactorial, netAcad</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUBJECTS -->
+<section id="subjects" class="py-5">
+  <div class="container fade-in">
+    <h2 class="text-center mb-4" data-i18n="sub_title">Completed Subjects</h2>
+    <ul class="list-group list-group-flush">
+      <li class="list-group-item" data-i18n="sub_1">Programming Principles</li>
+      <li class="list-group-item" data-i18n="sub_2">Discrete Mathematics</li>
+      <li class="list-group-item" data-i18n="sub_3">Computer Architecture</li>
+      <li class="list-group-item" data-i18n="sub_4">Database Systems</li>
+      <li class="list-group-item" data-i18n="sub_5">Web Development</li>
+    </ul>
+  </div>
+</section>
+
+<!-- EXTRACURRICULAR -->
+<section id="extracurricular" class="py-5 bg-light">
+  <div class="container fade-in">
+    <h2 class="text-center mb-4" data-i18n="extra_title">Extracurricular Activities</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title" data-i18n="extra_1">Student Club</h5>
+            <p class="card-text" data-i18n="extra_1_desc">Member of the English Speaking Club.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title" data-i18n="extra_2">Volunteering</h5>
+            <p class="card-text" data-i18n="extra_2_desc">Volunteered at the university open day.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FUTURE -->
+<section id="future" class="py-5">
+  <div class="container fade-in">
+    <h2 class="text-center mb-4" data-i18n="fut_title">Future Plans</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title" data-i18n="fut_short">Short-term</h5>
+            <p class="card-text" data-i18n="fut_short_desc">Finish 3-4 year with good grades, Learn React, Build a portfolio website</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title" data-i18n="fut_long">Long-term</h5>
+            <p class="card-text" data-i18n="fut_long_desc">Improve my English, Start a small project, Get an internship</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section id="contacts" class="py-5 bg-dark text-white">
+  <div class="container text-center fade-in">
+    <h2 class="mb-4" data-i18n="con_title">Contacts</h2>
+    <p data-i18n="con_desc">Feel free to reach out:</p>
+    <div class="d-flex justify-content-center gap-3 flex-wrap">
+      <a href="mailto:gulzamal434@gmail.com" class="btn btn-outline-light"><i class="bi bi-envelope"></i> Email</a>
+      <a href="https://github.com/zamal434" target="_blank" rel="noopener" class="btn btn-outline-light"><i class="bi bi-github"></i> GitHub</a>
+      <a href="https://linkedin.com/in/zhamal42" target="_blank" rel="noopener" class="btn btn-outline-light"><i class="bi bi-linkedin"></i> LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer class="py-3 text-center bg-black text-white">
+  <small>© 2026 <span data-i18n="hero_name">Your Name</span>. <span data-i18n="footer_text">All rights reserved.</span></small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

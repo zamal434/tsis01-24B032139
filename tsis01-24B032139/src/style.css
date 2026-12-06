@@ -1,0 +1,160 @@
+/* Minecraft (Пиксельді) стилі */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+  font-family: 'Press Start 2P', monospace; /* Пиксельді қаріп */
+  background-color: #3b3b3b; /* Қараңғы сұр (тау жынысы) */
+  background-image: url('https://www.transparenttextures.com/patterns/cubes.png'); /* Текстура */
+  color: #ffffff;
+  scroll-behavior: smooth;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* HERO (Басты бет) */
+.hero {
+  min-height: 100vh;
+  background-color: #5d9e3b; /* Көгал жасыл түсі */
+  background-image: url('https://www.transparenttextures.com/patterns/diagmonds-light.png');
+  border-bottom: 8px solid #3e6d27; /* Шөптің қалыңдығы */
+  padding-top: 100px;
+  text-align: center;
+}
+
+.hero h1 {
+  text-shadow: 4px 4px 0px #000; /* Қатты көлеңке */
+  color: #fff;
+  font-size: 2rem;
+}
+
+.hero img {
+  border: 4px solid #fff;
+  box-shadow: 6px 6px 0px #000;
+  image-rendering: pixelated; /* Суретті пиксельді ету */
+  border-radius: 0 !important; /* Домалақтықты алып тастау */
+}
+
+/* Барлық секциялар */
+section {
+  scroll-margin-top: 80px;
+  padding: 50px 0;
+}
+
+h2 {
+  color: #fcd34d; /* Алтын түс */
+  text-shadow: 3px 3px 0px #000;
+  margin-bottom: 40px;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+/* Карточкалар (Minecraft үйшігі сияқты) */
+.card {
+  background-color: #7c5237; /* Ағаш түсі */
+  border: 4px solid #4a2e1b; /* Қалың қоңыр жиек */
+  border-radius: 0;
+  box-shadow: 6px 6px 0px #1a1a1a;
+  transition: none; /* Анимация жоқ (қатты болуы керек) */
+}
+
+.card-body {
+  padding: 1.5rem;
+  background-color: #8b6343; /* Ашық ағаш */
+  border: 2px solid #5e3a21;
+  margin: 4px;
+}
+
+.card-title {
+  color: #fcd34d;
+  text-shadow: 2px 2px 0px #000;
+  font-size: 1rem;
+}
+
+.card-text {
+  color: #e5e5e5;
+  font-size: 0.8rem;
+}
+
+/* Тізім (Subjects) - Тасты блоктар */
+.list-group-item {
+  background-color: #888;
+  color: #fff;
+  border: 3px solid #555;
+  border-radius: 0;
+  box-shadow: 4px 4px 0px #222;
+  margin-bottom: 10px;
+  font-size: 0.8rem;
+  padding: 15px;
+  transition: none;
+}
+
+/* Байланыс (Contacts) */
+#contacts {
+  background-color: #1a1a1a !important;
+  border-top: 8px solid #444;
+}
+
+#contacts .btn {
+  background-color: #5d9e3b;
+  border: 3px solid #3e6d27;
+  border-radius: 0;
+  color: white;
+  box-shadow: 4px 4px 0px #000;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.7rem;
+  padding: 15px;
+  text-transform: uppercase;
+}
+
+#contacts .btn:hover {
+  background-color: #4a7d2f;
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #000;
+}
+
+/* Навигация (Minecraft Панелі) */
+.navbar {
+  background-color: #2a2a2a !important;
+  border-bottom: 4px solid #111;
+  padding: 10px 0;
+}
+
+.navbar-brand, .nav-link {
+  color: #fcd34d !important;
+  font-size: 0.8rem;
+  text-shadow: 2px 2px 0px #000;
+}
+
+.nav-link:hover {
+  color: #fff !important;
+}
+
+/* Тіл батырмалары */
+.lang-btn {
+  background-color: #444 !important;
+  border: 2px solid #000 !important;
+  color: white !important;
+  border-radius: 0 !important;
+  box-shadow: 2px 2px 0px #000;
+  padding: 5px 10px;
+}
+
+.lang-btn.active {
+  background-color: #5d9e3b !important;
+  color: white !important;
+}
+
+/* Footer */
+footer {
+  background-color: #111;
+  border-top: 4px solid #333;
+  font-size: 0.7rem;
+  color: #888;
+}
+
+/* Мобильді нұсқа */
+@media (max-width: 768px) {
+  body { font-size: 12px; }
+  .hero h1 { font-size: 1.5rem; }
+  .card { margin-bottom: 20px; }
+}
