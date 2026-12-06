@@ -1,4 +1,3 @@
-/* Minecraft (Пиксельді) стилі */
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 
 body {
@@ -54,7 +53,13 @@ h2 {
   border: 4px solid #4a2e1b; /* Қалың қоңыр жиек */
   border-radius: 0;
   box-shadow: 6px 6px 0px #1a1a1a;
-  transition: none; /* Анимация жоқ (қатты болуы керек) */
+  transition: all 0.3s ease; /* Анимацияны қосу */
+}
+
+/* Тінтуірді апарғанда (hover) не болады */
+.card:hover {
+  transform: translateY(-8px); /* 8 пиксельге жоғары көтеріледі */
+  box-shadow: 10px 10px 0px #1a1a1a; /* Көлеңкесі үлкейеді */
 }
 
 .card-body {
@@ -85,7 +90,16 @@ h2 {
   margin-bottom: 10px;
   font-size: 0.8rem;
   padding: 15px;
-  transition: none;
+  transition: all 0.3s ease; /* Бұл өзгерісті жұмсақ етеді */
+}
+
+/* Тінтуірді апарған кездегі әсер */
+.list-group-item:hover {
+  transform: translateX(10px); /* Оң жаққа 10 пиксель жылжиды */
+  background-color: #00ffcc; /* Улы жасыл түске (Minecraft-тағы сиқыр әсері) өзгереді */
+  color: #000; /* Жазу қара болады */
+  box-shadow: 6px 6px 0px #000; /* Көлеңкесі үлкейеді */
+}
 }
 
 /* Байланыс (Contacts) */
