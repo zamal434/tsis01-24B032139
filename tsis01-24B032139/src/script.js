@@ -151,7 +151,7 @@ function setLanguage(lang) {
       el.textContent = translations[lang][key];
     }
   });
-  document.documentElement.lang = lang;
+  document.documentElement.lang = (lang === 'kz') ? 'kk' : lang;
   localStorage.setItem('lang', lang);
   document.querySelectorAll('.lang-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.lang === lang);
