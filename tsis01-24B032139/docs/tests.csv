@@ -1,0 +1,13 @@
+test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,AC-01,language,Click RU button,Russian text,Russian text,PASS,2026-12-05,docs/evidence/lang-ru.png,
+T-02,AC-02,functional,Scroll to Education,KBTU card visible,KBTU card visible,PASS,2026-12-05,docs/evidence/lang-en.png,
+T-03,AC-03,functional,Scroll to Achievements,Project cards visible,Project cards visible,PASS,2026-12-05,docs/evidence/lang-en.png,
+T-04,AC-04,functional,Scroll to Subjects,List visible,List visible,PASS,2026-12-05,docs/evidence/lang-en.png,
+T-05,AC-05,functional,Scroll to Future,Plans visible,Plans visible,PASS,2026-12-05,docs/evidence/lang-en.png,
+T-06,AC-06,functional,Scroll to Contacts,Contacts visible,Contacts visible,PASS,2026-12-05,docs/evidence/lang-en.png,
+T-07,,responsive,Open on 320px width,No horizontal scroll,No scroll,PASS,2026-12-05,docs/evidence/mobile-view.png,
+T-08,,security,Search for phone number,No phone found,No phone found,PASS,2026-12-05,,
+T-09,,security,Check HTTPS,HTTPS enabled,HTTPS enabled,PASS,2026-12-05,,
+T-10,,accessibility,Check alt texts,All images have alt,All have alt,PASS,2026-12-05,,
+T-11,,functional,Click GitHub link,Opens in new tab,Opens in new tab,PASS,2026-12-05,,
+T-12,,language,Click KZ button,Kazakh text,Kazakh text,PASS,2026-12-05,docs/evidence/lang-kz.png,

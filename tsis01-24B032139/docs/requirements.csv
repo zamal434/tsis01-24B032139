@@ -1,0 +1,27 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language on every main page,high,1
+FR-02,FR,,Site displays KBTU education,high,1
+FR-03,FR,,Site displays previous school,high,1
+FR-04,FR,,Site contains Achievements section,high,1
+FR-05,FR,,Site contains Subjects section,medium,2
+FR-06,FR,,Site contains Extracurricular section,medium,2
+FR-07,FR,,Site contains Future Plans section,high,1
+FR-08,FR,,Site contains Contacts section,medium,2
+NFR-01,NFR,,Responsive design 320px-1920px,high,1
+NFR-02,NFR,,Accessible alt-texts and contrast,high,1
+NFR-03,NFR,,Privacy-safe (no phone/address),high,1
+NFR-04,NFR,,Fast loading <3s,medium,2
+NFR-05,NFR,,Maintainable code structure,medium,1
+NFR-06,NFR,,Cross-browser compatibility,medium,2
+US-01,US,FR-01,As a visitor I want to read the site in Russian,high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all text is Russian",high,1
+US-02,US,FR-02,As a visitor I want to see KBTU education,high,1
+AC-02,AC,US-02,"Given the home page, When I scroll to Education, Then I see KBTU",high,1
+US-03,US,FR-04,As a visitor I want to see achievements,high,1
+AC-03,AC,US-03,"Given the home page, When I open Achievements, Then I see projects",high,1
+US-04,US,FR-05,As a visitor I want to see subjects,medium,2
+AC-04,AC,US-04,"Given the home page, When I open Subjects, Then I see a list",medium,2
+US-05,US,FR-07,As a visitor I want to see future plans,high,1
+AC-05,AC,US-05,"Given the home page, When I open Future, Then I see short and long term",high,1
+US-06,US,FR-08,As a visitor I want to see contacts,medium,2
+AC-06,AC,US-06,"Given the home page, When I click Contacts, Then I see email and GitHub",medium,2
