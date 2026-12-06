@@ -1,0 +1,13 @@
+{
+  "student_id": "24B032139",
+  "full_name": "Kalysh Gulzhamal",
+  "group": "Tue, 16 - 19",
+  "site_url": "https://24b032139.freedev.app",
+  "repo_url": "https://github.com/zamal434/tsis01-24B032139",
+  "release_tag": "v1.0",
+  "vibe_platform": "DeepSeek",
+  "vibe_project_url": "https://chat.deepseek.com/",
+  "languages": ["kk", "ru", "en"],
+  "has_auth": false,
+  "known_limitations": ["InfinityFree injects ads", "No backend database"]
+}
