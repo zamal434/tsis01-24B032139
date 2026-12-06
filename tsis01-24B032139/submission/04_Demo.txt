@@ -1,0 +1,4 @@
+URL: https://24b032139.freedev.app
+Commit: v1.0
+Test credentials: not required
+Known limitations: InfinityFree injects an ad script, causing false positives in WAVE.
