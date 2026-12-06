@@ -1,2 +1,2 @@
 Repository: https://github.com/zamal434/tsis01-24B032139
-Vibe platform project: https://www.deepseek.com/
+Vibe platform project: https://chat.deepseek.com/
